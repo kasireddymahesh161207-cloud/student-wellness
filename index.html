@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Wellness Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Daily Wellness Check-In</h1>
+    </header>
+    <main>
+        <form id="checkin-form">
+            <label for="mood">How are you feeling today?</label>
+            <select id="mood" required>
+                <option value="">Select Mood</option>
+                <option value="happy">Happy</option>
+                <option value="sad">Sad</option>
+                <option value="anxious">Anxious</option>
+                <option value="stressed">Stressed</option>
+                <option value="calm">Calm</option>
+                <option value="excited">Excited</option>
+            </select>
+            <label for="thoughts">Share your thoughts (optional):</label>
+            <textarea id="thoughts" placeholder="What's on your mind?"></textarea>
+            <button type="submit">Submit Check-In</button>
+        </form>
+        <div id="recommendations" style="display: none;">
+            <h2>Personalized Recommendations</h2>
+            <p id="rec-text"></p>
+        </div>
+        <button id="view-dashboard">View Dashboard</button>
+        <button id="view-resources">Wellness Resources</button>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
